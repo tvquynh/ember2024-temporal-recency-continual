@@ -1,0 +1,13 @@
+# F11 — Less Data, More Tuning
+# Production envs use /home/apps/venv (shared per memory `user_server_venv.md`).
+# This file is for local Windows dev or fresh server install.
+
+python>=3.10
+numpy
+scipy
+scikit-learn
+polars>=0.20
+pyarrow
+lightgbm>=4.6
+matplotlib
+pytest

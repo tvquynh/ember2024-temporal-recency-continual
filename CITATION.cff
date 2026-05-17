@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "EMBER2024 Temporal Recency and Continual Fine-Tuning for Evasive Malware Detection"
+authors:
+  - family-names: "Trinh"
+    given-names: "Van-Quynh"
+    orcid: "https://orcid.org/0009-0006-0514-6123"
+    affiliation: "Posts and Telecommunications Institute of Technology (PTIT), Vietnam"
+  - family-names: "Huynh"
+    given-names: "De-Thu"
+    orcid: "https://orcid.org/0000-0002-1227-0281"
+    affiliation: "Saigon International University (SIU), Vietnam"
+  - family-names: "Huynh"
+    given-names: "Trong-Thua"
+    orcid: "https://orcid.org/0000-0003-3934-1067"
+    affiliation: "Posts and Telecommunications Institute of Technology (PTIT), Vietnam"
+  - family-names: "Le"
+    given-names: "Ngoc-Hieu"
+    affiliation: "Posts and Telecommunications Institute of Technology (PTIT), Vietnam"
+repository-code: "https://github.com/tvquynh/ember2024-temporal-recency-continual"
+license: MIT
+date-released: 2026-05-18
+version: "1.0.0"
+keywords:
+  - malware-detection
+  - EMBER2024
+  - lightgbm
+  - continual-learning
+  - temporal-recency
+  - evasive-malware

@@ -1,0 +1,14 @@
+{
+  "title": "EMBER2024 Temporal Recency and Continual Fine-Tuning for Evasive Malware Detection",
+  "description": "Code for the IEEE Access paper 'Less Data, More Tuning: Temporal Recency and Continual Fine-Tuning Dramatically Improve Evasive Malware Detection on EMBER2024'. Reproduces all results: temporal windowing sweep, 12-week sliding position scan, continual fine-tuning via LightGBM init_model warm-start, replay buffer, exponential temporal decay weighting, and per-file-type breakdown across Win32, Win64, and .NET.",
+  "creators": [
+    {"name": "Trinh, Van-Quynh", "affiliation": "Posts and Telecommunications Institute of Technology", "orcid": "0009-0006-0514-6123"},
+    {"name": "Huynh, De-Thu", "affiliation": "Saigon International University", "orcid": "0000-0002-1227-0281"},
+    {"name": "Huynh, Trong-Thua", "affiliation": "Posts and Telecommunications Institute of Technology", "orcid": "0000-0003-3934-1067"},
+    {"name": "Le, Ngoc-Hieu", "affiliation": "Posts and Telecommunications Institute of Technology"}
+  ],
+  "keywords": ["malware-detection", "EMBER2024", "lightgbm", "continual-learning", "temporal-recency", "evasive-malware"],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open"
+}

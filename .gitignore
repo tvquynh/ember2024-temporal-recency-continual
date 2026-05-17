@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+results/
+results_full/
+results_test/
+.venv/
+venv/
+*.log
+.DS_Store
+*.swp
